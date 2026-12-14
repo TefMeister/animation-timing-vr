@@ -1,8 +1,8 @@
 # Animation & Timing — freeze, step and nudge the player's animations; tune a mod's clips and timings
 
-> 🔧 **Built, not yet tried on a real game (2026-11-07).** Everything here was checked against a stand-in game
-> (`test\fake_game.py`) and the self-test; the first run against Resident Evil Village with Visceral RE8 is still to
-> come. Removing the script's file from the game's `reframework\autorun` folder undoes everything the script does; the
+> 🔧 **v0.6, in use with Resident Evil Village (Visceral RE8).** First run on the real game on the pretend headset
+> (2026-11-14), worn in Village since 2026-11-24: HOLD A FRAME and the arrows step the LEMI's magazine on its way out.
+> Checked each time against a stand-in game (`test\fake_game.py`) and the self-test. Removing the script's file from the game's `reframework\autorun` folder undoes everything the script does; the
 > mod's edit and timing files are plain text in its data folder and can be deleted.
 
 <img src="docs/app-window.png" width="460">
@@ -39,13 +39,15 @@ Three boxes, each folding away:
   goes back to the built-in number.
 
 The controller, through Window View (the same as Hand Poser since 2026-11-24): **LT** on a part ticks its section box (the left stick then walks the sliders of every ticked section), **left stick** picks a slider (a yellow frame), **right stick** tunes it, or every ticked slider in the ticked sections (left / right −1 / +1, up / down −5 / +5, held repeats), **A** ticks the picked slider, **B** unticks the section's sliders, **X** undo / **Y** redo on the last slider used only (the window's one ↶ ↷ pair does the same), and while a grip holds a window nothing here moves. Not worn yet. So a frame can be tuned from inside the headset; **CLEAR ALL TICKS** unticks everything.
-Only the helper window you clicked last answers the buttons (Hand Poser, Grip Zones, Gun Poser, Animation & Timing):
+Only the helper window you clicked last answers the buttons (Hand Poser, Grip Zones, Weapon Poser, Animation & Timing):
 a click anywhere in it is enough, so ticked boxes in the other windows stay still. Until one is clicked, all answer.
 
 ## Get it
 
-Build it yourself: `build.bat` (only the C# compiler that ships with Windows) then `install.ps1` for a desktop icon.
-A zip under Releases follows once it has run on a real game. The game needs
+**Download:** [AnimationTiming-v0.6.zip](https://github.com/TefMeister/animation-timing-vr/releases/download/v0.6/AnimationTiming-v0.6.zip)
+(v0.6, 2026-12-14; check it against `SHA256SUMS.txt` on the [release page](https://github.com/TefMeister/animation-timing-vr/releases/tag/v0.6)).
+Unzip, right-click `install.ps1`, choose **Run with PowerShell**; no administrator rights needed. Or build it yourself:
+`build.bat` (only the C# compiler that ships with Windows) then `install.ps1` for a desktop icon. The game needs
 [REFramework](https://github.com/praydog/REFramework); the OUR CLIPS and TIMINGS boxes need
 [Visceral RE8](https://github.com/TefMeister/visceral-re8-vr) build b080 or later.
 
