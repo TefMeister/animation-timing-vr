@@ -88,6 +88,23 @@ Unzip, right-click `install.ps1`, choose **Run with PowerShell**; no administrat
 build\uitest 60` stands in for the script and the mod; start the window with `--game build\uitest\FakeGame` and every
 button has something to act on. `test\click.py` presses buttons by caption, `test\grab_window.py` photographs the window.
 
+## Virus scanners may flag this download
+
+We asked about 74 virus scanners about this download (version v0.6, asked 2026-12-26). Most find nothing, and neither does Windows' own scanner. These flag it as possibly not safe:
+
+- `AnimationTiming-v0.6.zip`: Bkav: W32.Malware.B8B2EC86; Kingsoft: malware.kb.c.931; Malwarebytes: MachineLearning/Anomalous.100%
+
+Every label above is a general one, a guess from the file's shape, not the name of one particular known virus. Small, new programs without a paid maker's certificate get such labels, and so do tools that reach into a running game. We do not pay for a certificate, so this will likely stay.
+
+What you can do:
+
+- Read the source in this repository; the download is built from it.
+- Ask the scanners yourself: look the file's fingerprint (SHA-256) up at virustotal.com.
+- A newer version is a new file and can get other answers than the ones above.
+- If your own virus scanner stops it, do not switch the scanner off for us. Open an issue here instead.
+
+Fingerprint of `AnimationTiming-v0.6.zip`: `a36008df812ba0779dc4fcb74a1228892f91a55be5755bb9cc96fc73ae1e42a2`
+
 ## Credits
 
 - [praydog](https://github.com/praydog) for REFramework, which the script runs on.
