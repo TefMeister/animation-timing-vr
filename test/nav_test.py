@@ -7,7 +7,7 @@ block (the controllers), in build\navtest only: no real game, no real mouse (cli
     python test\nav_test.py            -> PASS / FAIL lines, build\navtest\*.png
 
 Needs Window View and the real Animation & Timing closed (the controller block and the window title are the same)."""
-import ctypes, json, mmap, os, shutil, struct, subprocess, sys, threading, time
+import ctypes, json, mmap, os, shutil, struct, subprocess, sys, time
 from ctypes import wintypes
 
 HERE = os.path.dirname(os.path.abspath(__file__))
